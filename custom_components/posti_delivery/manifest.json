@@ -1,0 +1,12 @@
+{
+  "domain": "posti_delivery",
+  "name": "Posti Delivery Calendar",
+  "codeowners": ["@taysuus"],
+  "config_flow": true,
+  "documentation": "https://github.com/taysuus/hass-posti-delivery-calendar",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/taysuus/hass-posti-delivery-calendar/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Posti Delivery Calendar",
+        "description": "Track Posti mail delivery days for your postal code.",
+        "data": {
+          "postal_code": "Postal code"
+        },
+        "data_description": {
+          "postal_code": "Your five-digit Finnish postal code, e.g. 00100."
+        }
+      }
+    },
+    "error": {
+      "invalid_postal_code": "Posti has no delivery information for this postal code. Check that it is a valid five-digit Finnish postal code.",
+      "cannot_connect": "Could not connect to the Posti API. Try again later."
+    },
+    "abort": {
+      "already_configured": "This postal code is already configured."
+    }
+  },
+  "entity": {
+    "calendar": {
+      "delivery_days": {
+        "name": "Delivery days"
+      }
+    },
+    "binary_sensor": {
+      "delivery_today": {
+        "name": "Mail delivery today"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Posti Delivery Calendar",
+        "description": "Seuraa Postin jakelupäiviä postinumerollesi.",
+        "data": {
+          "postal_code": "Postinumero"
+        },
+        "data_description": {
+          "postal_code": "Viisinumeroinen suomalainen postinumerosi, esim. 00100."
+        }
+      }
+    },
+    "error": {
+      "invalid_postal_code": "Postilla ei ole jakelutietoja tälle postinumerolle. Tarkista, että se on kelvollinen viisinumeroinen suomalainen postinumero.",
+      "cannot_connect": "Yhteys Postin rajapintaan epäonnistui. Yritä myöhemmin uudelleen."
+    },
+    "abort": {
+      "already_configured": "Tämä postinumero on jo määritetty."
+    }
+  },
+  "entity": {
+    "calendar": {
+      "delivery_days": {
+        "name": "Jakelupäivät"
+      }
+    },
+    "binary_sensor": {
+      "delivery_today": {
+        "name": "Postinjakelu tänään"
+      }
+    }
+  }
+}
